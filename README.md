@@ -1,7 +1,7 @@
-<h1 align="center">Olá Mundo👋, eu sou Lycio Watanabe</h1>
+<h1 align="center">Olá 👋, eu sou Lycio Watanabe</h1>
 
 <h3 align="center">
-Doutor em Química Analítica Instrumental | Automação | Ciência de Dados | Modelagem Computacional | Inteligência Artificial
+Doutor em Química Analítica Instrumental | Automação | Ciência de Dados | Sistemas Embarcados | Inteligência Artificial
 </h3>
 
 <div align="center">
@@ -18,18 +18,17 @@ Doutor em Química Analítica Instrumental | Automação | Ciência de Dados | M
 🎓 **Mestre em Química Analítica**  
 🎓 **Graduado em Química**
 
-💡 Atuo na interface entre **ciência, tecnologia e inovação**, desenvolvendo soluções em:
+💡 Atuo na convergência entre **ciência, tecnologia e inovação**, desenvolvendo soluções em:
 
 - Automação e instrumentação científica  
+- Sistemas embarcados e IoT  
 - Ciência e análise de dados  
 - Modelagem computacional  
 - Inteligência Artificial aplicada  
 - Desenvolvimento de sistemas e bancos de dados  
 - Processamento e interpretação de dados experimentais  
 
-📚 Pesquisador e entusiasta de tecnologias emergentes, sempre explorando novas ferramentas para integrar **química, computação e automação inteligente**.
-
-⚡ Interesse especial em **desenvolvimento de soluções escaláveis para pesquisa, indústria e inovação tecnológica**.
+📚 Pesquisador com interesse em integrar **química, computação, automação e hardware embarcado** para criar soluções inteligentes e escaláveis.
 
 ---
 
@@ -43,18 +42,48 @@ Doutor em Química Analítica Instrumental | Automação | Ciência de Dados | M
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
+---
+
 ### Desenvolvimento Web & Banco de Dados
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### Automação & Instrumentação
+---
+
+### Sistemas Embarcados & Hardware
 
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=Arduino&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge)
+![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberry-pi&logoColor=white)
+![Banana Pi](https://img.shields.io/badge/Banana%20Pi-F9C80E?style=for-the-badge)
 
-### Áreas de Atuação
+---
 
-`Química Analítica` `Machine Learning` `Visão Computacional` `IoT` `Automação Laboratorial` `Modelagem Estatística`
+### Sistemas Operacionais & Redes
+
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+📌 Conhecimentos em:
+
+- Administração básica Linux  
+- Redes de computadores  
+- Configuração de serviços e conectividade  
+- Comunicação serial e protocolos embarcados  
+- Integração hardware/software  
+
+---
+
+## 🔬 Áreas de Atuação
+
+`Química Analítica`  
+`Machine Learning`  
+`IoT`  
+`Automação Laboratorial`  
+`Sistemas Embarcados`  
+`Visão Computacional`  
+`Modelagem Estatística`  
+`Aquisição de Dados`
 
 ---
 
@@ -70,17 +99,6 @@ Doutor em Química Analítica Instrumental | Automação | Ciência de Dados | M
 
 ---
 
-## 🔬 Áreas de Interesse
-
-- Inteligência Artificial aplicada à ciência  
-- Quimiometria  
-- Processamento de sinais e imagens  
-- Automação de processos laboratoriais  
-- Ciência de dados experimental  
-- Sistemas inteligentes para análise instrumental  
-
----
-
 ## 🌐 Conecte-se comigo
 
 💼 **LinkedIn**  
@@ -90,7 +108,7 @@ https://www.linkedin.com/in/lycio-watanabe-20840468/
 
 <div align="center">
 
-### “Transformando ciência em inovação através da tecnologia.”
+### "Transformando ciência em inovação através da tecnologia."
 
 ⭐ Obrigado pela visita ao meu perfil!
 
